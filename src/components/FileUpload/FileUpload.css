@@ -1,0 +1,53 @@
+/* FileUpload component styles */
+.file-upload-container {
+  background: white;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  margin: 40px auto;
+}
+
+.file-upload-container h1 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+.file-upload-input {
+  display: none;
+}
+
+.file-upload-label {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-weight: 500;
+}
+
+.file-upload-label:hover {
+  background: #0056b3;
+}
+
+.file-upload-label:active {
+  transform: translateY(1px);
+}
+
+/* Alternative simple input styling */
+.simple-file-input {
+  padding: 8px;
+  border: 2px dashed #ccc;
+  border-radius: 6px;
+  background: #f8f9fa;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.simple-file-input:hover {
+  border-color: #007bff;
+}
